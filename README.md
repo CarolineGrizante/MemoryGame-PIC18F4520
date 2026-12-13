@@ -4,7 +4,7 @@ Um projeto interativo de jogo da memória desenvolvido com o microcontrolador **
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Criar um jogo da memória eletrônico com:
 
@@ -16,7 +16,7 @@ Criar um jogo da memória eletrônico com:
 
 ---
 
-## ⚙️ Plataforma e Ferramentas
+## Plataforma e Ferramentas
 
 -  **Microcontrolador:** PIC18F4520  
 -  **IDE:** MPLAB X IDE  
@@ -25,7 +25,7 @@ Criar um jogo da memória eletrônico com:
 
 ---
 
-## 🕹️ Funcionamento do Jogo
+## Funcionamento do Jogo
 
 ### 1. Início
 
@@ -77,7 +77,7 @@ Criar um jogo da memória eletrônico com:
 
 ## Imagens e GIFs do Projeto
 
-### 🎮 Simulação no PicSimLab
+### Simulação no PicSimLab
 
 *Elementos utilizados*  
 ![Início do jogo com LDR](JogoPIC18F4520/PicSimLab-1.png)
@@ -90,7 +90,7 @@ Criar um jogo da memória eletrônico com:
 
 ---
 
-### ⚙️ Configurações do Projeto
+### Configurações do Projeto
 
 *Conexão e uso do display para mostrar a pontuação*  
 ![Configuração do Display de 7 segmentos](JogoPIC18F4520/ConfiguraçõesDisplay7.png)
@@ -112,7 +112,7 @@ Criar um jogo da memória eletrônico com:
 
 ---
 
-### 🌀 Animações (GIFs)
+### Animações (GIFs)
 
 *Visualização da placa*  
 ![Sequência de LEDs animada](JogoPIC18F4520/PicSimLab-4.gif)
@@ -120,7 +120,7 @@ Criar um jogo da memória eletrônico com:
 *Display de 7 segmentos aumentando a pontuação após resposta correta*  
 ![Display atualizando pontuação](JogoPIC18F4520/PicSimLab-5.gif)
 
-## 🚀 Como executar
+## Como executar
 
 1. Clone esse repositório:
 

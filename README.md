@@ -1,128 +1,149 @@
-# 🧠 Jogo da Memória com PIC18F4520 
+<h1 align="center">🧠 Memory Game with PIC18F4520 </h1>
 
-Um projeto interativo de jogo da memória desenvolvido com o microcontrolador **PIC18F4520**, usando **MPLAB X IDE + XC8** e simulado na **placa McLab2 do PicSimLab**.
+<p align="center">
+  An interactive electronic memory game built with the <strong>PIC18F4520</strong> microcontroller, developed using <strong>MPLAB X IDE + XC8</strong> and simulated on the <strong>McLab2 board in PicSimLab</strong>.
+</p>
 
----
-
-## Objetivo
-
-Criar um jogo da memória eletrônico com:
-
--  **LEDs coloridos**
--  **Botões de entrada**
--  **Display de 7 segmentos**
-- **Músicas com buzzer** 
--  **Sensor LDR para iniciar o jogo**
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
 
 ---
 
-## Plataforma e Ferramentas
+## Objective
 
--  **Microcontrolador:** PIC18F4520  
--  **IDE:** MPLAB X IDE  
--  **Compilador:** XC8  
--  **Simulador:** PicSimLab – Placa McLab2
+Build an electronic memory game featuring:
 
----
-
-## Funcionamento do Jogo
-
-### 1. Início
-
-- O sistema fica em **modo de espera**.
-- O jogo inicia **automaticamente** quando o **sensor LDR detectar pouca luz** (ex: cobrindo o sensor).
-
-### 2. Rodada do Jogo
-
-- O microcontrolador gera uma **sequência aleatória** de LEDs, aumentando a dificuldade a cada nível.
-- O jogador deve **memorizar e repetir** a sequência com os **botões RB0 a RB3**:
-  - 🟢 RB0: Verde  
-  - 🔴 RB1: Vermelho  
-  - 🔵 RB2: Azul  
-  - 🟡 RB3: Amarelo
-- O sistema **valida a entrada** após cada botão pressionado.
-
-### 3. Validação
-
-- **Acertou:**  
-  - Nível aumenta  
-  - Display de 7 segmentos atualiza  
-  - Nova sequência mais longa 
-
-- **Errou:**  
-  - Toca som de erro no buzzer   
-  - Reinicia o jogo para o **nível 0**   
-
-### 4. Final do Jogo
-
-- O jogo termina quando o jogador completa o **Nível 9** com sucesso.
-- O jogo reinicia automaticamente para uma nova rodada.
+- **Colored LEDs**
+- **Push buttons for user input**
+- **7-segment display**
+- **Melodies/sounds with a buzzer**
+- **LDR light sensor to start the game**
 
 ---
 
-## 🔌 Componentes Utilizados
+## Platform and Tools
 
-| Componente             | Descrição                                      |
-|------------------------|-----------------------------------------------|
-| 🧠 PIC18F4520           | Microcontrolador principal                    |
-| 🟢🔴🔵🟡 LEDs             | Saída visual (RD0 a RD3)                      |
-| 🎮 Botões (RB0–RB3)    | Entrada do jogador                            |
-| 🔢 Display 7 segmentos | Mostra o nível/pontuação (0 a 9)              |
-| 🔊 Buzzer              | Música de erro e vitória                      |
-| 🎚️ Potenciômetro       | Controle de volume do buzzer                  |
-| 🌑 Sensor LDR          | Gatilho de início com baixa luminosidade      |
+- **Microcontroller:** PIC18F4520
+- **IDE:** MPLAB X IDE
+- **Compiler:** XC8
+- **Simulator:** PicSimLab – McLab2 Board
 
 ---
 
+## How the Game Works
 
-## Imagens e GIFs do Projeto
+### 1. Start
+- The system remains in **standby mode**.
+- The game starts **automatically** when the **LDR sensor detects low light** (e.g., covering the sensor).
 
-### Simulação no PicSimLab
+### 2. Game Round
+- The microcontroller generates a **random sequence** of LEDs, increasing in length/difficulty with each level.
+- The player must **memorize and repeat** the sequence using buttons **RB0 to RB3**:
+  - 🟢 **RB0:** Green
+  - 🔴 **RB1:** Red
+  - 🔵 **RB2:** Blue
+  - 🟡 **RB3:** Yellow
+- The system **validates the input** after each button press.
 
-*Elementos utilizados*  
-![Início do jogo com LDR](JogoPIC18F4520/PicSimLab-1.png)
+### 3. Validation
+- **Correct:**
+  - Level increases
+  - 7-segment display updates
+  - A new, longer sequence is generated
+- **Wrong:**
+  - Error sound plays on the buzzer
+  - Game resets back to **level 0**
 
-*Início do jogo ao cobrir o sensor LDR*  
-![Sequência de LEDs - Nível 1](JogoPIC18F4520/PicSimLab-2.png)
-
-*Sequência gerada até o nível 4*  
-![Sequência de LEDs - Nível 2](JogoPIC18F4520/PicSimLab-3.png)
-
----
-
-### Configurações do Projeto
-
-*Conexão e uso do display para mostrar a pontuação*  
-![Configuração do Display de 7 segmentos](JogoPIC18F4520/ConfiguraçõesDisplay7.png)
-
-*LEDs conectados aos pinos RD0–RD3*  
-![Configuração dos LEDs](JogoPIC18F4520/ConfiguraçõesLeds.png)
-
-*Botões conectados aos pinos RB0–RB3*  
-![Configuração dos Botões](JogoPIC18F4520/ConfiguraçõesBotões.png)
-
-*Buzzer para som de erro e vitória*  
-![Configuração do Buzzer](JogoPIC18F4520/ConfiguraçõesBuzzer.png)
-
-*Volume do buzzer ajustado por potenciômetro*  
-![Controle de volume com Potenciômetro](JogoPIC18F4520/ConfiguraçõesPotenciômetro.png)
-
-*LDR utilizado para iniciar o jogo*  
-![Sensor LDR como gatilho](JogoPIC18F4520/ConfiguraçõesLDR.png)
+### 4. End of Game
+- The game is won when the player successfully completes **Level 9**.
+- The game automatically restarts for a new round.
 
 ---
 
-### Animações (GIFs)
+## Components Used
 
-*Visualização da placa*  
-![Sequência de LEDs animada](JogoPIC18F4520/PicSimLab-4.gif)
+| Component | Description |
+| :--- | :--- |
+| 🧠 **PIC18F4520** | Main microcontroller |
+| 🟢🔴🔵🟡 **LEDs** | Visual output (RD0 to RD3) |
+| 🎮 **Buttons (RB0–RB3)** | Player input |
+| 🔢 **7-Segment Display** | Shows current level/score (0 to 9) |
+| 🔊 **Buzzer** | Error and victory melodies |
+| 🎚️ **Potentiometer** | Buzzer volume control |
+| 🌑 **LDR Sensor** | Low-light start trigger |
 
-*Display de 7 segmentos aumentando a pontuação após resposta correta*  
-![Display atualizando pontuação](JogoPIC18F4520/PicSimLab-5.gif)
+---
 
-## Como executar
+## Project Images and GIFs
 
-1. Clone esse repositório:
+### Simulation in PicSimLab
 
-```bash
-git clone https://github.com/CarolineGrizante/MemoryGame-PIC18F4520.git
+*Elements used*  
+![Game start with LDR](JogoPIC18F4520/PicSimLab-1.png)
+
+*Starting the game by covering the LDR sensor*  
+![LED sequence - Level 1](JogoPIC18F4520/PicSimLab-2.png)
+
+*Generated sequence up to level 4*  
+![LED sequence - Level 4](JogoPIC18F4520/PicSimLab-3.png)
+
+---
+
+### Project Configurations
+
+*Connection and usage of the display to show the score*  
+![7-segment display configuration](JogoPIC18F4520/ConfiguraçõesDisplay7.png)
+
+*LEDs connected to pins RD0–RD3*  
+![LEDs configuration](JogoPIC18F4520/ConfiguraçõesLeds.png)
+
+*Buttons connected to pins RB0–RB3*  
+![Buttons configuration](JogoPIC18F4520/ConfiguraçõesBotões.png)
+
+*Buzzer for error and victory sounds*  
+![Buzzer configuration](JogoPIC18F4520/ConfiguraçõesBuzzer.png)
+
+*Buzzer volume adjusted by potentiometer*  
+![Potentiometer volume control](JogoPIC18F4520/ConfiguraçõesPotenciômetro.png)
+
+*LDR used to trigger the game start*  
+![LDR sensor as trigger](JogoPIC18F4520/ConfiguraçõesLDR.png)
+
+---
+
+### Animations (GIFs)
+
+*Board overview*  
+![Animated LED sequence](JogoPIC18F4520/PicSimLab-4.gif)
+
+*7-segment display updating the score after a correct answer*  
+![Display updating score](JogoPIC18F4520/PicSimLab-5.gif)
+
+---
+
+## How to Run the Project
+
+### Prerequisites
+- [MPLAB X IDE](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) installed
+- [MPLAB XC8 Compiler](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers) installed
+- [PicSimLab](https://github.com/lcgamboa/picsimlab) simulator installed
+
+### Steps
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/CarolineGrizante/MemoryGame-PIC18F4520.git](https://github.com/CarolineGrizante/MemoryGame-PIC18F4520.git)
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd MemoryGame-PIC18F4520
+   ```
+3. Open the project in **MPLAB X IDE** and build it using the **XC8** compiler to generate the `.hex` file.
+4. Open **PicSimLab**, select the **McLab2** board with the **PIC18F4520** microcontroller.
+5. Load the generated `.hex` file (`File` → `Load Hex`), then cover the LDR sensor to start playing!
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
